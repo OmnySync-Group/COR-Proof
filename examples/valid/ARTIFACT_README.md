@@ -1,5 +1,3 @@
-[DRAFT — KEEPER REVIEW REQUIRED]
-
 # ARTIFACT_README — Governance Constraint Demo
 
 ---
@@ -109,6 +107,6 @@ argument engages the strongest opposing case rather than omitting it.
 
 - **Schema validity:** Expected PASS (run validator to confirm)
 - **Truth validation:** NOT performed — this is a structural demonstration
-- **Human review:** REQUIRED before publication — `[DRAFT — KEEPER REVIEW REQUIRED]`
+- **Human review:** Maintainer-reviewed prior to publication
 
 This artifact was generated during the OmnySync Group LLC HN Readiness Sprint (2026-05-30).

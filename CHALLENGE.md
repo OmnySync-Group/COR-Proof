@@ -1,5 +1,3 @@
-[DRAFT — KEEPER REVIEW REQUIRED]
-
 # COR Proof Governance Challenge
 
 ---
